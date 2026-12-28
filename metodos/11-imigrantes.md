@@ -32,7 +32,7 @@ A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certida
 | Portugal | [Digitarq](https://digitarq.arquivos.pt), [tombo.pt](https://tombo.pt) (acha os livros de cada freguesia), [Nós, Portugueses](https://nosportugueses.pt/pt/paroquiais), [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/) (famílias já montadas, em poucas regiões). Passaportes nos arquivos distritais |
 | Itália | [Portale Antenati](https://antenati.cultura.gov.it), registro civil por província, grátis e sem login. [Passo a passo](#itália-descobrir-o-comune-e-usar-o-portale-antenati) |
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar) |
-| Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país) |
+| Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. [Hesse Renano](#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), lista de imigrantes e livros de igreja. Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país) |
 | Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia. Outras regiões: [três impérios, três arquivos](#polônia-e-ucrânia-que-império-era) |
 | Hungria | [Aldeias alemãs do Bakony](#hungria-aldeias-alemãs-do-bakony-em-veszprém), livros de igreja |
 | Ucrânia | [Que império era](#polônia-e-ucrânia-que-império-era). Achou dois livros do mesmo ato? [Veja a diferença](06-leitura-de-documentos.md#quando-há-dois-livros-do-mesmo-ato) |
@@ -134,6 +134,23 @@ Exemplo inventado: Rita Curió procura o casamento dos avós, de 1890, no distri
 *Engana* quando a série tem falha: confira se o livro do seu cartório e do seu ano está lá.
 
 Dica de [carloshbcabral](https://github.com/carloshbcabral), no [PR 40](https://github.com/jotage0410/genealogia-brasil/pull/40). Em 27/12/2026 ele viu essa diferença nas duas listas, e nós conferimos. Grátis e sem cadastro.
+
+### Alemanha: Hesse Renano, da aldeia ao livro da igreja
+Serve quando a família era católica e veio da região de Alzey, Worms e Mainz. O papel daqui costuma dizer só "Alemanha", "Hesse" ou "Prússia". São duas fontes grátis e sem login: uma dá a **aldeia e o navio**, a outra mostra a **página do livro**.
+
+1. Abra a [lista de imigrantes de Alzey-Worms](https://www.auswanderung-rlp.de/fileadmin/Rheinhessenportal/Themenportale/Auswanderung/Bilder/Auswanderungslisten/Deutsche_Einwandererliste_im_Suedbrasilien_aus_dem_Landkreis_Alzey-Worms.pdf), um PDF de Rodrigo Trespach com 121 famílias que vieram para o Sul do Brasil de 1825 a 1860. Traz nascimento, religião, ofício, aldeia, navio e chegada.
+2. Procure o sobrenome com Ctrl+F, em mais de uma grafia. Procure também a aldeia: parentes saíam do mesmo lugar em anos diferentes.
+3. Com a aldeia e o ano, abra a [diocese de Mainz no Matricula](https://data.matricula-online.eu/de/deutschland/mainz/) e escolha a paróquia. Câmera azul abre as imagens. Câmera cinza, não.
+4. Clique no ícone de livro, *Matrikelinfos*. Ele diz em que páginas estão batismos (*Taufen*), casamentos (*Heiraten*) e enterros (*Sterbefälle*).
+5. Mude o número depois de `?pg=` no endereço para pular de página. O número da imagem não é o da folha.
+
+Exemplo inventado: Rita Curió aparece como "alemã" em uma colônia do Sul. A lista traz uma família Curió, com a aldeia e o ano da chegada. No livro da aldeia, o batismo de Rita dá o nome dos pais, e o casamento deles dá os avós.
+
+Vale também para quem já achou o registro no índice do FamilySearch e viu "imagem restrita": a mesma página pode estar aberta no Matricula.
+
+*Engana:* em 28/12/2026 o Matricula tinha só 18 paróquias da diocese de Mainz, em ordem alfabética, até Freimersheim. Na mesma paróquia pode haver livro sem imagem. A lista de Alzey-Worms não é completa: zero ali não quer dizer que a família não veio de lá. E há tio e sobrinho com o mesmo nome, da mesma aldeia: confira a data. O texto dos livros testados é em latim.
+
+Testado em 28/12/2026: a lista inteira, com um sobrenome que apareceu, e uma paróquia, com páginas de batismo, casamento e enterro. As datas bateram com o índice do FamilySearch.
 
 ### Alemanha: o resto do país
 Antes da unificação alemã (1871), o registro no Brasil frequentemente diz apenas "Prússia", "Hesse", "Baviera", "Pomerânia", "Hannover" ou "Alemanha". O registro civil alemão (*Standesamt*) começou em **1874** na Prússia e em **1876** no Império Alemão inteiro; antes disso, a fonte principal é a igreja.
