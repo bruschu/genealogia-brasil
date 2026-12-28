@@ -42,6 +42,7 @@ A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certida
 | França: Córsega | [Arquivo da ilha](#frança-registro-civil-da-córsega), registro civil por comuna, grátis e sem cadastro |
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar) |
 | Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. [Hesse Renano](#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), lista de imigrantes e livros de igreja. Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país) |
+| Holanda | [Open Archives](#holanda-quem-morreu-no-porto-antes-de-embarcar): óbito de emigrante que morreu no porto |
 | Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia. Outras regiões: [três impérios, três arquivos](#polônia-e-ucrânia-que-império-era) |
 | Hungria | [Aldeias alemãs do Bakony](#hungria-aldeias-alemãs-do-bakony-em-veszprém), livros de igreja |
 | Ucrânia | [Que império era](#polônia-e-ucrânia-que-império-era). Achou dois livros do mesmo ato? [Veja a diferença](06-leitura-de-documentos.md#quando-há-dois-livros-do-mesmo-ato) |
@@ -234,6 +235,22 @@ Antes da unificação alemã (1871), o registro no Brasil frequentemente diz ape
 - **Mudança de fronteira:** parte da antiga Prússia, Pomerânia e Silésia hoje fica na **Polônia** ou na Rússia. Os livros antigos dessas regiões costumam estar nos arquivos estatais poloneses.
 
 Escrito por [brunomartinsmv](https://github.com/brunomartinsmv), no [PR 27](https://github.com/jotage0410/genealogia-brasil/pull/27). Em 27/12/2026 ele viu quais endereços abrem. **Ninguém fez ainda uma busca com nome aqui.** Se você fizer, conte o que deu.
+
+### Holanda: quem morreu no porto, antes de embarcar
+Muito alemão vinha para o Brasil por um porto holandês. Se alguém morria ali, ou no navio ainda parado, o óbito podia ficar no registro civil holandês. Serve quando a família chega aqui com o pai ou a mãe **sozinho com filhos pequenos** e ninguém sabe o porquê.
+
+1. Na lista de chegada no Brasil, anote o sobrenome, o ano e se falta o marido ou a mulher.
+2. Abra o [Open Archives](https://www.openarchieven.nl), que junta índices de arquivos da Holanda. A busca é grátis e sem login. O site tem versão em inglês.
+3. Escreva o sobrenome e o ano na mesma caixa: `Jatobá 1827`. Repita com o ano anterior e com outras grafias.
+4. Em **Source type**, escolha *Civil registration deaths*, os óbitos. Em **Place**, veja se há cidade de porto, como Den Helder.
+5. Abra a ficha. **Deceased** é quem morreu, com idade e terra natal. **Partner** é o marido ou a mulher. **Remark** é a observação: ali pode estar o nome do navio.
+6. Compare idade, terra natal e filhos com o que você já tem. Só o nome não basta.
+
+Exemplo inventado: Bento Jatobá chega a uma colônia do Sul em dezembro, com três filhos e sem mulher. O site traz Rita Curió, mulher de Bento Jatobá, morta em junho daquele ano em Den Helder, "a bordo do navio tal".
+
+*Engana:* é índice, feito por outra pessoa, e o nome da aldeia alemã pode vir torto. A foto depende do arquivo de origem e pode não abrir. O navio da morte pode não ser o que chegou ao Brasil. Não achar não prova nada: a pessoa pode ter morrido no mar, ou o livro pode não estar no índice.
+
+Testado em 28/12/2026, com um sobrenome e o ano de 1827: vieram 21 resultados, e um deles era o óbito procurado, com idade, terra natal, marido e navio. A foto não abriu. Não testei outros anos.
 
 ### Polônia: do índice ao livro
 Se a busca pelo nome não trouxer nada, procure a paróquia. O índice de nomes pode cobrir menos anos que as imagens. Para a mesma vila, confira a religião e a época antes de escolher o livro.
