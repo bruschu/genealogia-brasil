@@ -151,6 +151,19 @@ Há livro aberto, com foto, que não tem transcrição. A busca de texto complet
 
 **Quando engana:** página em branco também mostra o painel vazio. E, se a foto não abrir, o problema é do site naquela hora: pare e volte depois. Testado em 27/12/2026, por amostra, nos livros de uma cidade: quase todos os de casamento estavam sem transcrição, e o de proclamas tinha. Dica de [maronpsi-coder](https://github.com/maronpsi-coder), no [PR 51](https://github.com/jotage0410/genealogia-brasil/pull/51).
 
+### Sem transcrição e sem achar o nome: o que ainda dá para fazer no livro
+Três coisas que ajudam quando você já listou os livros da cidade em **Imagens** e a busca por nome não trouxe nada:
+
+1. **Veja a tabela de nomes embaixo da imagem.** O painel Transcrição está vazio? Abra a mesma imagem sem `view=fullText` no endereço. Em alguns livros o site mostra ali os nomes, as idades, os pais e a data daquela folha. Passe imagem por imagem e leia a tabela. Achou um nome parecido? Confira na foto.
+2. **Leia também os livros dos anos seguintes.** O livro de nascimentos traz a data em que a pessoa foi **registrada**, que pode ser anos depois do parto. Criança que falta no ano certo pode estar mais adiante, às vezes junto com os irmãos, registrados no mesmo dia.
+3. **Título estranho não descarta o livro.** O site pode dar ao livro o nome de um lugar que não tem nada a ver com ele, como o de uma escola. Leia um registro inteiro: ele diz a paróquia ou o distrito de verdade.
+
+**Exemplo inventado:** Rita Curió nasceu em 1896, e o livro desse ano não a traz. No livro de 1904, o pai, Bento Jatobá, registra no mesmo dia Rita e dois irmãos.
+
+**O que voltou no teste, em 28/12/2026:** nos livros de nascimentos de Taquara, no Rio Grande do Sul, de janeiro a abril de 1904 (filme 004090051, itens 3 e 4), há crianças nascidas desde 1894. Num livro de óbitos de Santo Antônio da Patrulha sem transcrição (filme 004090822, item 6), a tabela trouxe os nomes. Um livro com nome de escola municipal (filme 004090067, item 1) era do cartório de Santa Cristina do Pinhal.
+
+**Quando engana:** a tabela é leitura de máquina, erra nome e data e pula registro. Não apareceu nela? Isso não prova que o registro não existe. E nem todo livro tem a tabela. Dica de [bruschu](https://github.com/bruschu), no [PR 000](https://github.com/jotage0410/genealogia-brasil/pull/000).
+
 ### A transcrição deste livro presta? Faça a amostra
 A conta de cima mede o índice. Esta mede a **transcrição**, o texto que a busca de texto completo usa. Serve para saber quanto vale um "não apareceu".
 
