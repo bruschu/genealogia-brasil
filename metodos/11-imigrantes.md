@@ -252,6 +252,24 @@ Exemplo inventado: Bento Jatobá chega a uma colônia do Sul em dezembro, com tr
 
 Testado em 28/12/2026, com um sobrenome e o ano de 1827: vieram 21 resultados, e um deles era o óbito procurado, com idade, terra natal, marido e navio. A foto não abriu. Não testei outros anos. Dica de [bruschu](https://github.com/bruschu), no [PR 103](https://github.com/jotage0410/genealogia-brasil/pull/103).
 
+### Holanda: alemães anotados na fronteira, de 1823 a 1828
+Serve quando a lista de chegada diz só "Prússia" ou "Alemanha" e você quer a **aldeia**, o **navio** ou o motivo de faltar gente na família.
+
+O livro [*Durch Holland nach Brasilien*](https://www.martiusstaden.org.br/images/conteudo/325_30624_134306.pdf), de Friedrich Hüttenberger (2024), traz nomes de alemães anotados na Holanda a caminho da América. É um PDF grátis de 50 páginas, em alemão, sem login. Há listas de 1823, 1825, 1827 e 1828.
+
+1. Na lista de chegada no Brasil, anote o sobrenome, o dia e os nomes dos filhos.
+2. Abra o PDF e procure o sobrenome com Ctrl+F. Não veio? Teste outras grafias: os nomes foram escritos de ouvido.
+3. Ao lado do nome, `F+4` quer dizer mulher e mais quatro pessoas. O número pequeno colado ao sobrenome leva à nota, em geral no pé da mesma página.
+4. Leia a nota: `*` é nascimento, `+` é morte, `F` é a mulher, `Ki` são os filhos, `SL` é a chegada a São Leopoldo. `Hb.56-77` é a página 56, número 77, do registro de entrada da colônia (códice C-333).
+5. Veja no começo da lista, ou na nota, qual foi o navio.
+6. Faltou alguém na chegada? Procure o óbito no porto, como na seção anterior.
+
+Exemplo inventado: Bento Jatobá chega a São Leopoldo em dezembro, com dois filhos e sem mulher. A lista de junho diz `JATOBÁ Bento, F+4`. A nota dá a aldeia e conta que a mulher e dois filhos morreram na viagem.
+
+*Engana:* é livro, não o papel. O dia da chegada e parte dos filhos vêm do registro da colônia: bater com ele **não é uma segunda prova**. O ano de nascimento pode ter sido calculado pela idade. O autor às vezes supõe quem é a pessoa e avisa com *wohl* ou *vermutlich*, "provavelmente". Quem saiu por Hamburgo ou Bremen não está ali, e faltam os anos de 1824 e 1826.
+
+Testado em 28/12/2026, com uma família de 1827: vieram a lista da fronteira, o navio, a aldeia e as mortes na viagem. O sobrenome da mulher e o ano de nascimento do marido não batiam com outras fontes. Procurei outros sobrenomes de imigrantes e vários não estavam. Dica de [bruschu](https://github.com/bruschu).
+
 ### Polônia: do índice ao livro
 Se a busca pelo nome não trouxer nada, procure a paróquia. O índice de nomes pode cobrir menos anos que as imagens. Para a mesma vila, confira a religião e a época antes de escolher o livro.
 
