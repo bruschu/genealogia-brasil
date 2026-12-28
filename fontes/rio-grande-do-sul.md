@@ -46,13 +46,31 @@ Exemplo inventado: o índice diz "Jatobá, Bento, 9". A página 9 está na image
 Mostra a família inteira muito antes do registro civil, com quem veio da Europa e quem nasceu no Brasil.
 
 1. Abra o [filme 008162683](https://www.familysearch.org/search/film/008162683?cat=1148359) pelas miniaturas. O livro começa na imagem 129, com o ano no título.
-2. O nome da picada fica no alto de cada página. Padre Eterno está na imagem 165, Dois Irmãos vai da 204 à 223 e Picada Feliz da 229 à 232.
-3. Leia a casa toda: "M" é a mulher e "f" é filho ou filha. A primeira coluna traz o lote.
+2. O nome da localidade fica no alto de cada página. Digite o número da imagem para ir direto:
+
+| Localidade | Imagens |
+|---|---|
+| Vila de São Leopoldo, alemães, por quarteirão | 129 a 140 |
+| Vila de São Leopoldo, brasileiros | 140 a 144 |
+| Feitoria | 145 a 151 |
+| Sendente e Guary, hoje Lomba Grande, em Novo Hamburgo | 152 a 163 |
+| Padre Eterno | 164 a 169 |
+| Mundo Novo | 170 a 174 |
+| Outra picada, de título difícil de ler | 175 a 177 |
+| Campo Bom | 177 a 183 |
+| Campo Ocidental, brasileiros | 184 a 186 |
+| Campo Ocidental, alemães | 187 a 203 |
+| Dois Irmãos | 204 a 224 |
+| Picada Feliz | 229 a 232 |
+
+3. Leia a casa toda: "M" é a mulher e "f" é filho ou filha. A primeira coluna traz o lote. Há ainda ofício, religião, pátria e, em observações, o gado e os cavalos.
 4. Compare as idades com os batismos e casamentos da igreja.
+5. Olhe os vizinhos do mesmo lote: um velho ou uma viúva ali pode ser pai, mãe ou sogra. É pista, não prova.
+6. Família negra da região? A lista traz nome, idade e origem de muitas pessoas escravizadas, dentro da casa de quem as escravizava.
 
 Exemplo inventado: lote 90, "Bento Jatobá, 30, lavrador, católico, Prússia; Rosa, M, 28; Ana, f, 2, Brasil".
 
-*Engana:* a mulher aparece sem sobrenome, e dois casais no mesmo lote podem não ser parentes. Não vi índice por nome neste livro.
+*Engana:* a mulher quase sempre aparece sem sobrenome. Quando há um entre parênteses, pode ser o de solteira ou o do primeiro marido. O nome dela pode divergir do da igreja, e as idades erram alguns anos. Dois casais no mesmo lote podem não ser parentes. O título diz 1848, os resumos são de 1º de janeiro de 1849, e um estudo cita a lista como de 1854. Há folhas apagadas entre a 170 e a 203, e a 225 apareceu fechada em 28/12/2026. Não vi índice por nome neste livro.
 
 ### Colônias italianas: chegada, lote e os quatro avós
 Serve para família da Serra Gaúcha. Tudo no FamilySearch, com conta grátis.
