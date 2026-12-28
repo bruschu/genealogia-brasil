@@ -162,7 +162,7 @@ Três coisas que ajudam quando você já listou os livros da cidade em **Imagens
 
 **O que voltou no teste, em 28/12/2026:** nos livros de nascimentos de Taquara, no Rio Grande do Sul, de janeiro a abril de 1904 (filme 004090051, itens 3 e 4), há crianças nascidas desde 1894. Num livro de óbitos de Santo Antônio da Patrulha sem transcrição (filme 004090822, item 6), a tabela trouxe os nomes. Um livro com nome de escola municipal (filme 004090067, item 1) era do cartório de Santa Cristina do Pinhal.
 
-**Quando engana:** a tabela é leitura de máquina, erra nome e data e pula registro. Não apareceu nela? Isso não prova que o registro não existe. E nem todo livro tem a tabela. Dica de [bruschu](https://github.com/bruschu), no [PR 000](https://github.com/jotage0410/genealogia-brasil/pull/000).
+**Quando engana:** a tabela é leitura de máquina, erra nome e data e pula registro. Não apareceu nela? Isso não prova que o registro não existe. E nem todo livro tem a tabela. Dica de [bruschu](https://github.com/bruschu), no [PR 131](https://github.com/jotage0410/genealogia-brasil/pull/131).
 
 ### A transcrição deste livro presta? Faça a amostra
 A conta de cima mede o índice. Esta mede a **transcrição**, o texto que a busca de texto completo usa. Serve para saber quanto vale um "não apareceu".
