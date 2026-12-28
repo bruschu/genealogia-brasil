@@ -268,7 +268,7 @@ Exemplo inventado: Bento Jatobá chega a São Leopoldo em dezembro, com dois fil
 
 *Engana:* é livro, não o papel. O dia da chegada e parte dos filhos vêm do registro da colônia: bater com ele **não é uma segunda prova**. O ano de nascimento pode ter sido calculado pela idade. O autor às vezes supõe quem é a pessoa e avisa com *wohl* ou *vermutlich*, "provavelmente". Quem saiu por Hamburgo ou Bremen não está ali, e faltam os anos de 1824 e 1826.
 
-Testado em 28/12/2026, com uma família de 1827: vieram a lista da fronteira, o navio, a aldeia e as mortes na viagem. O sobrenome da mulher e o ano de nascimento do marido não batiam com outras fontes. Procurei outros sobrenomes de imigrantes e vários não estavam. Dica de [bruschu](https://github.com/bruschu).
+Testado em 28/12/2026, com uma família de 1827: vieram a lista da fronteira, o navio, a aldeia e as mortes na viagem. O sobrenome da mulher e o ano de nascimento do marido não batiam com outras fontes. Procurei outros sobrenomes de imigrantes e vários não estavam. Dica de [bruschu](https://github.com/bruschu), no [PR 157](https://github.com/jotage0410/genealogia-brasil/pull/157).
 
 ### Polônia: do índice ao livro
 Se a busca pelo nome não trouxer nada, procure a paróquia. O índice de nomes pode cobrir menos anos que as imagens. Para a mesma vila, confira a religião e a época antes de escolher o livro.
