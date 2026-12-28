@@ -63,6 +63,12 @@ Número baixo não quer dizer que não há livro: ele pode estar indexado só co
 - "Faça sua busca novamente" é erro do site. Repita uma vez e anote como não pesquisado.
 - As palavras com `+` podem ser de pessoas diferentes da mesma folha.
 - A coleção "Brasil, Registros de Cemitérios" pode trazer a mesma pessoa duas vezes, com cidades de estados diferentes. Vimos isso em dois casos, em dezembro de 2026. Não use o lugar dela sem conferir no óbito.
+- **O índice pode pôr o registro no estado errado.** Vimos um casamento de São Leopoldo, no Rio Grande do Sul, indexado como do Maranhão e com o ano anterior. A busca com cidade e ano deu zero, e a busca só pelos nomes também não mostrou o casamento na primeira página. O que resolveu foi folhear:
+  1. Busque o casal sem lugar e sem ano. Os batismos dos filhos dão a época: comece um ou dois anos antes do mais velho.
+  2. Abra o livro de casamentos da paróquia onde eles moravam e [folheie pela data](#folhear-um-livro).
+  3. Achou? O título do livro, no alto da página, diz a paróquia de verdade. Anote o lugar e a data **da imagem**, e que o índice está errado.
+
+  Exemplo inventado: Bento Jatobá e Rita Curió batizam a primeira filha em 1888. O casamento não aparece na busca. No livro da paróquia, em maio de 1887, está o termo, com os pais dos dois. *Engana:* o casal pode ter casado na paróquia da noiva, e pode haver outro casal de mesmo nome no outro estado. Testado em 28/12/2026, com um casamento só.
 - O índice erra a letra: Q vira G, "Ferreira" vira "Ferrei- Ra", mês abreviado vira outro mês.
 - Abra a ficha de cada pessoa do registro indexado. Profissão e idade só aparecem ali.
 - **Curinga com "exato" no campo vizinho pode dar zero.** Num teste, `Bent*` com `Jatobá` exato deu zero, e `Bento` com `Jatobá`, os dois exatos, trouxe dezesseis. Em outro teste, curinga e "exato" juntos funcionaram. O zero vem sem aviso: antes de acreditar, tire o "exato" ou o curinga e refaça.
