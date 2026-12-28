@@ -250,7 +250,7 @@ Exemplo inventado: Bento Jatobá chega a uma colônia do Sul em dezembro, com tr
 
 *Engana:* é índice, feito por outra pessoa, e o nome da aldeia alemã pode vir torto. A foto depende do arquivo de origem e pode não abrir. O navio da morte pode não ser o que chegou ao Brasil. Não achar não prova nada: a pessoa pode ter morrido no mar, ou o livro pode não estar no índice.
 
-Testado em 28/12/2026, com um sobrenome e o ano de 1827: vieram 21 resultados, e um deles era o óbito procurado, com idade, terra natal, marido e navio. A foto não abriu. Não testei outros anos.
+Testado em 28/12/2026, com um sobrenome e o ano de 1827: vieram 21 resultados, e um deles era o óbito procurado, com idade, terra natal, marido e navio. A foto não abriu. Não testei outros anos. Dica de [bruschu](https://github.com/bruschu), no [PR 103](https://github.com/jotage0410/genealogia-brasil/pull/103).
 
 ### Polônia: do índice ao livro
 Se a busca pelo nome não trouxer nada, procure a paróquia. O índice de nomes pode cobrir menos anos que as imagens. Para a mesma vila, confira a religião e a época antes de escolher o livro.
