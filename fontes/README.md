@@ -3,7 +3,7 @@
 - [nacional.md](nacional.md): fontes que valem para o país todo.
 - [lista.md](lista.md): **tudo o que usamos**, um por um: arquivos, índices, livros, teses, almanaques e jornais. É aqui que entra o que você descobrir.
 - [estados.md](estados.md): arquivo público de cada estado, com o que já foi conferido.
-- [alagoas.md](alagoas.md): guia curto. Livros de igreja de Viçosa e de Capela e cartório de Quebrangulo, com o que abre, o que está fechado e o que falta em cada livro.
+- [alagoas.md](alagoas.md): guia curto. Livros de igreja de Viçosa e de Capela e cartórios de Quebrangulo e de Limoeiro de Anadia, com o que abre, o que está fechado e o que falta. Ensina também a pedir documento ao Arquivo Público.
 - [bahia.md](bahia.md): o guia mais completo, porque foi onde este método nasceu. Serve de exemplo para os outros.
 - [ceara.md](ceara.md): guia curto, montado pelo Claude. Mostra que dá para começar com pouco.
 - [para.md](para.md): guia curto, começado por uma indicação de fora. Uma issue já basta para um estado entrar.
@@ -12,7 +12,7 @@
 - [piaui.md](piaui.md): guia curto. O que há de registro civil de três cidades do sul no FamilySearch, e o que não há.
 - [rio-grande-do-norte.md](rio-grande-do-norte.md): guia curto, de uma issue de [luancavalcanti11](https://github.com/luancavalcanti11). Livros de igreja de Goianinha, com casamentos guardados dentro de um livro de batismos.
 - [santa-catarina.md](santa-catarina.md): guia curto, feito por [Takasss](https://github.com/Takasss). Registro civil e de igreja no FamilySearch, o acervo do Arquivo Público, inventários do Tribunal de Justiça e os donos de terra de 1920.
-- [minas-gerais.md](minas-gerais.md), [pernambuco.md](pernambuco.md), [rio-de-janeiro.md](rio-de-janeiro.md), [rio-grande-do-sul.md](rio-grande-do-sul.md) e [sao-paulo.md](sao-paulo.md): guias curtos, começados por [brunomartinsmv](https://github.com/brunomartinsmv) e completados por muita gente.
+- [minas-gerais.md](minas-gerais.md), [pernambuco.md](pernambuco.md), [rio-de-janeiro.md](rio-de-janeiro.md), [rio-grande-do-sul.md](rio-grande-do-sul.md) e [sao-paulo.md](sao-paulo.md): guias curtos, começados por [brunomartinsmv](https://github.com/brunomartinsmv) e completados por muita gente. O de Pernambuco tem uma parte grande sobre o Agreste, livro por livro, de [Lucasilva999](https://github.com/Lucasilva999).
 - [MODELO-ESTADO.md](MODELO-ESTADO.md): copie para escrever o guia do seu estado.
 
 **O seu estado não tem guia?** Peça ao Claude: "que arquivos existem no meu estado?". Ele procura, testa e pergunta se pode mandar para cá. É a contribuição que mais ajuda.

@@ -1,6 +1,6 @@
 # Alagoas
 
-Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2026. Guia curto: cobre os livros de igreja de Viçosa e de Capela. A parte de Quebrangulo é de [Lucasilva999](https://github.com/Lucasilva999), dezembro de 2026. Outras fontes do estado, mandadas por outras pessoas, estão na [lista](lista.md#acrescentadas-por-quem-usa): cartórios de Água Branca e de Pão de Açúcar e o catálogo do Arquivo Público.
+Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2026. Guia curto: cobre os livros de igreja de Viçosa e de Capela. As partes de Quebrangulo, de Limoeiro de Anadia e do Arquivo Público são de [Lucasilva999](https://github.com/Lucasilva999), dezembro de 2026. Outras fontes do estado, mandadas por outras pessoas, estão na [lista](lista.md#acrescentadas-por-quem-usa): cartórios de Água Branca e de Pão de Açúcar e o catálogo do Arquivo Público.
 
 ## Pela internet
 
@@ -34,6 +34,49 @@ De 27/09/1890 a 20/06/1928 o município se chamou **Vitória** (nos papéis, Vic
 
 **Quando engana:** existe Vitória de Santo Antão, em Pernambuco, e a capital do Espírito Santo. "Victoria" sozinha não basta: confira o estado na abertura do livro. Bom Conselho e Correntes, em Pernambuco, ficam perto, e a mesma família pode aparecer nos dois estados: veja [Pernambuco](pernambuco.md).
 
+### Limoeiro de Anadia, e as cidades que saíram dela
+
+O município se chamou só **Limoeiro** até o fim de 1943 e foi de Anadia até 1882. Quem nasceu em Arapiraca, Junqueiro ou Taquarana pode estar nos livros dele. Datas das fichas do IBGE, lidas em 28/12/2026.
+
+| Hoje | Quando era de Limoeiro | Outro nome |
+|---|---|---|
+| [Arapiraca](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/arapiraca.pdf) | até 1924 | |
+| [Junqueiro](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/junqueiro.pdf) | até 1903, de 1932 a 1935 e de 1938 a 1947 | |
+| [Taquarana](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/taquarana.pdf) | até 1962 | Cana Brava, até 1943; Cana Brava dos Paes, de 1954 até por volta de 1962 |
+| Coité do Nóia | até 1962; depois, de Taquarana, até 1963 | Coité |
+
+**Cartório de [Limoeiro de Anadia](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/limoeirodeanadia.pdf) no FamilySearch**, visto em 24/12/2026, com conta grátis. Não achei livro de igreja no catálogo.
+
+| Tipo | Anos | Filmes que usei |
+|---|---|---|
+| Nascimentos | 1888 a janeiro de 1933 | 7023141 (nov/1926 a jan/1933): só uma imagem abriu, e as vizinhas têm cadeado |
+| Casamentos | 1889 a 1954 | 7023164 (1922 a 1926); 7023165 (1926 a 1935), com **índice datilografado no fim**, com noivo e noiva; 7023166, 7023206, 7023207, 7023208 e 7023217 (1935 a 1950); 7023232 (1950 a 1954), com imagens restritas |
+| Óbitos | 1889 a 2005 | 7023277 (1962 a 1978) |
+
+Só fiz buscas na transcrição e abri folhas soltas: não li nenhum desses livros inteiro.
+
+**Exemplo inventado:** Rita Curió nasceu em 1935, e os nascimentos param em 1933. Procure o casamento dos pais, Bento Jatobá e Ana, no índice do fim do 7023165. Se eles eram de Arapiraca e casaram em 1920, o lugar no papel pode ser Limoeiro.
+
+**Quando engana:** há Limoeiro em Pernambuco e Limoeiro do Norte no Ceará. Imagem restrita não entra na busca: no livro de 1950 a 1954, a busca deu zero para uma família que tem registro nele. E o ano da lei não garante em que cartório a família foi: tente os dois.
+
+## Arquivo Público de Alagoas: como pedir
+
+Fica em Maceió, na rua Sá e Albuquerque, em Jaraguá. Regras das [normas do Arquivo e dos formulários](https://www.arquivopublico.al.gov.br/servicos/atendimento), lidas em 28/12/2026. **Ainda não fiz um pedido:** não sei quanto demora na prática.
+
+1. Ache a caixa no [catálogo](https://www.arquivopublico.al.gov.br/documentos?task=download.send&id=128&catid=9&m=0): procure no PDF o nome da cidade, também o antigo, e anote o número e os anos.
+2. Faça o cadastro de pesquisador, uma vez só. Há formulário na página de atendimento. Pede CPF e documento com foto.
+3. Marque a visita com pelo menos três dias úteis de antecedência, na sede, por telefone ou por e-mail. O horário é de segunda a sexta, das 8h às 14h, para maiores de 18 anos.
+4. Diga o assunto certo: só mostram o que foi pedido. Outro assunto exige novo agendamento.
+5. Leve lápis e papel. Foto, só com autorização e sem flash. Pode ser preciso levar luvas e máscara.
+
+A consulta é grátis; a cópia é paga por quem pede.
+
+**Mora longe?** As normas dizem que "em casos especiais" atendem por telefone e e-mail. Há também um formulário de solicitação de pesquisa na mesma página. Mande o número da caixa, o ano e o nome.
+
+**Exemplo inventado:** "Procuro o nascimento de Rita Curió, em Quebrangulo, em 1936, filha de Bento Jatobá. No catálogo, a caixa é a 4160."
+
+**Quando engana:** o catálogo diz o que há na caixa, não que o livro está inteiro ou legível. Registro recente pode ser de gente viva: não se publica.
+
 ## Como usar
 
 **Ver se o índice de um livro serve**
@@ -59,4 +102,6 @@ O batismo está nos livros com aviso de restrição, mas o casamento dos pais po
 ## Falta escrever
 - Batismos de Viçosa e casamentos de Capela, na imagem.
 - Como pedir busca no Arquivo Arquidiocesano de Maceió.
+- Quanto demora e o que responde o Arquivo Público de Alagoas a um pedido de longe.
+- Limoeiro de Anadia: ler os casamentos na imagem.
 - As outras cidades do estado.

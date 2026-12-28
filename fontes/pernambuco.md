@@ -1,6 +1,6 @@
 # Pernambuco
 
-Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados via HTTP em 27/12/2026; fontes que dependem de navegador, login ou estavam fora do ar no dia estão registradas abaixo. O portal de catálogos do Arquivo Público foi conferido por [Lucasilva999](https://github.com/Lucasilva999) em 28/12/2026.
+Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados via HTTP em 27/12/2026; fontes que dependem de navegador, login ou estavam fora do ar no dia estão registradas abaixo. O portal de catálogos do Arquivo Público foi conferido por [Lucasilva999](https://github.com/Lucasilva999) em 28/12/2026. As partes sobre o Agreste também são dele, de 23 a 28/12/2026.
 
 ## Pela internet
 
@@ -41,13 +41,80 @@ Eles dizem o volume e os anos, quase nunca o nome das pessoas. Servem para chega
 
 **Instituto Arqueológico, Histórico e Geográfico Pernambucano (IAHGP)**, no Recife ([arqueologico.com.br](https://arqueologico.com.br/), retornou HTTP 403 para programa em 27/12/2026; testar no navegador). Mantém biblioteca histórica, revista própria desde 1863 e manuscritos sobre Pernambuco colonial e imperial.
 
-**Memorial da Justiça de Pernambuco (TJPE)**, no Recife. Reúne processos judiciais históricos, inventários e testamentos recolhidos de comarcas antigas.
+**Memorial da Justiça de Pernambuco (TJPE)**, no Recife. Reúne processos judiciais históricos, inventários e testamentos recolhidos de comarcas antigas. Segundo [notícia de 19/11/2009](https://oabpe.org.br/cgj-pe-recebe-acervo-de-registro-civil-digitalizado/), recebeu também cópia digital do registro civil do estado, de 1889 a 2005, feita pela Sociedade Genealógica de Utah. Pode ajudar quando a imagem tem cadeado no FamilySearch. Só li a notícia, em 28/12/2026: não testei o acesso nem sei se a consulta continua. Pergunte antes de ir.
 
 ## Igreja
 
 A Diocese de Olinda foi criada em **1676** (mesmo ano do Rio de Janeiro) e cobriu durante séculos Pernambuco, Alagoas, Paraíba, Rio Grande do Norte e Ceará (até os desmembramentos de Fortaleza em 1854, Paraíba em 1892 e Maceió em 1900). Em 1918 passou a **Arquidiocese de Olinda e Recife** ([arquidioceseolindarecife.org](https://www.arquidioceseolindarecife.org), endereço abriu em 27/12/2026).
 
 No interior, surgiram depois Pesqueira (**1918**), Garanhuns (**1918**), Nazaré (**1918**), Petrolina (**1923**), Caruaru (**1948**) e outras. Livros paroquiais mais antigos ou processos matrimoniais de cidades desmembradas podem estar no arquivo da Arquidiocese de Olinda e Recife ou na primeira diocese criada para aquela região.
+
+## Agreste: lugares que mudaram de nome
+
+Quem procura pelo nome de hoje perde o registro antigo. Datas das fichas do IBGE, lidas em 28/12/2026.
+
+| Hoje | Nos papéis antigos | De qual município era |
+|---|---|---|
+| [Bom Conselho](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/bomconselho.pdf) | Papacaça ou Papa-Caça, até cerca de 1860 | Correntes ou Garanhuns, conforme o ano |
+| Caldeirões, distrito de Bom Conselho | Taquari ou Taquary; Caldeirões do Guedes, até 1938 | Bom Conselho |
+| [Saloá](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/saloa.pdf) | São Serafim, até 1938; Barro, de 1938 a 1943 | Bom Conselho, até 1963 |
+| Iatecá, distrito de Saloá | Prata, até 1943 | Bom Conselho, até 1963 |
+| [Terezinha](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/terezinha.pdf) | distrito só em 1948: antes, procure em Bom Conselho | Bom Conselho, até 1963 |
+| [Lagoa do Ouro](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/lagoadoouro.pdf) | Igatauá (ou Igatuá), de 1938 a 1958 | Correntes, até 1958 |
+| Igapó, distrito de Lagoa do Ouro | Lagoa do Emídio, até 1938 | [Correntes](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/correntes.pdf), até 1958 |
+| [Iati](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/iati.pdf) | Mocambo ou Mucambos, até 1938 | [Águas Belas](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/aguasbelas.pdf), até 1963 |
+| Itaíba | Pau Ferro, até 1938 | Águas Belas, até 1958 |
+| [Paranatama](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/paranatama.pdf) | Serrinha, até 1938; Itacoatiara, de 1938 a 1943 | [Garanhuns](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/garanhuns.pdf), até 1963 |
+| Caetés | São Caetano, até 1938 | Garanhuns, até 1963 |
+| [Brejão](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/brejao.pdf) | Brejão de Santa Cruz | Garanhuns, até 1958 |
+| Palmeirina | Palmeira, até 1943 | [Angelim](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/angelim.pdf), até 1943; antes, Canhotinho |
+| [São Bento do Una](https://biblioteca.ibge.gov.br/visualizacao/dtb/pernambuco/saobentodouna.pdf) | São Bento, até 1938 ou 1943 (as fichas do IBGE discordam) | Garanhuns, até 1860 |
+
+**Quando engana:**
+- O ano da lei não é o ano em que o escrivão trocou o nome. Aceite os dois nomes por alguns anos.
+- Para Caldeirões, o IBGE só mostra Taquari sumindo e Caldeirões aparecendo entre 1911 e 1933. A ligação vem dos livros: os guardados como Caldeirões dizem "2º distrito, Taquary" por dentro.
+- A divisa com Alagoas é perto, e a família podia casar de um lado e registrar do outro. Veja [Alagoas](alagoas.md).
+
+## Agreste: livros de cartório no FamilySearch
+
+Lidos ou folheados por [Lucasilva999](https://github.com/Lucasilva999) de 23 a 27/12/2026, com conta grátis, de casa. O número é o do grupo de imagens, para pôr em `q.groupName` ou `q.filmNumber` ([como buscar num filme só](../metodos/03-familysearch-buscar.md)). As primeiras e as últimas imagens costumam ter cadeado, e o miolo abre.
+
+| Lugar | O que há e onde | Repare |
+|---|---|---|
+| **Bom Conselho**, casamentos | 4144924: item 3 (1889 a 1898), 4 (jun/1897 a 1906), 5 (1902 a jan/1908), 6 (jan/1908 a mai/1912). Outra cópia do item 4: 107470728 | Índice dos noivos no fim dos itens 3, 5 e 6. O site diz que o item 3 vai até 1906 e que o 5 começa em 1906: os dois estão errados |
+| Bom Conselho, nascimentos | 4144923: item 9 (1889 a fev/1899) e 10 (1902 a cerca de 1913) | Item 9 com índice no começo (imagens 4 a 16); item 10, no fim, pelo nome do **pai** (187 a 194) |
+| Bom Conselho, óbitos | 4144925: itens 1 e 2 (de 1889 em diante), 3 a 7 (mai/1909 a jul/1918), 8 a 11 (ago/1918 a ago/1932) | Índice no fim dos itens 2 a 7. Falta de ago/1914 a jul/1915 |
+| **Caldeirões**, casamentos | 4145492: itens 13 (abr/1899 a out/1908), 14 (até out/1915), 15 (até fev/1918), 16 (até nov/1920). Depois 107470611 (até fev/1924), 107470612 (até jul/1927), 107470613 (até nov/1928), 107470614 (até dez/1932) e 4145493, item 5 (jan/1933 a fev/1935) | Sem casamentos de jun/1903 a dez/1905 e de mar/1929 a set/1931. O site diz que o item 16 vai até 1935: acaba em 1920 |
+| Caldeirões, óbitos | 4145493, item 9 (1917 a mai/1943), 107470635 (até mai/1944), 107470630 (mai/1946 a jul/1948), 107470631 (até mai/1954) | Quase nada entre 1925 e 1932. O item 7 do 4145493 está guardado como óbitos, mas é de **casamentos** de 1937 e 1938 |
+| **Águas Belas** | 4144922: nascimentos, itens 6 a 10 e 12 (1889 a 1931); casamentos, itens 13 (1889 a nov/1906) e 14 (até jul/1917). 4144923: casamentos, itens 1 a 3 (1918 a 1937); óbitos, itens 4 a 8 (1889 a 1896 e 1914 a 1931) | No item 14, os noivos estão na margem, o que deixa folhear rápido. Há óbitos de 1935 no meio dele. Dos nascimentos e óbitos, só vi a lista |
+| **Garanhuns**, sede, casamentos | [004144876](https://www.familysearch.org/pt/search/catalog/koha:501526): itens 14 a 23 (1889 a 1913) | **Índice datilografado, de 1900 a 1975, no item 13** (imagens 1501 a 1575): por ano e inicial do noivo, com livro e folha. Itens 15 a 23: só vi título e datas |
+| São João, então distrito de Garanhuns | 004144864, item 13: casamentos, jul/1902 a ago/1918 | A transcrição é boa: perdeu 9% dos nomes na amostra |
+| **Correntes** | [Cartório, 1889 em diante](https://www.familysearch.org/pt/search/catalog/koha:502908) | Só fiz buscas e abri folhas soltas |
+
+**Outros livros do Agreste, só com busca ou folhas soltas.** Em alguns só busquei palavras, sem abrir a imagem. Os anos são os do título do site, que erra: confira na folha.
+
+| Lugar | Filme |
+|---|---|
+| Correntes | 4144926: casamentos de 1909 a 1931 e óbitos de 1889 a 1929. 4145503: casamentos de 1931 a 1951 e óbitos de 1931 a 1945. 4145514: óbitos de 1945 a 1976 |
+| Igapó e Lagoa do Ouro | 4145517: em Igapó, casamentos entre 1896 e 1929, óbitos de 1946 a 1951 (item 15) e de ago/1962 a fev/1989 (item 17); em Lagoa do Ouro, óbitos de 1971 a 1999 (item 2) |
+| Saloá e Iatecá | 4145495: casamentos de Saloá, de 1921 a 1951 (item 6). 4145500: óbitos de Saloá, de 1972 a 1992 (item 2), e de Iatecá, de 1949 a 1951 (item 10) |
+| Brejão | 4145522: casamentos de 1914 a 1921 (item 7) e de mai/1922 a abr/1925 (item 11) |
+| Jupi | 4145700: óbitos, em livros de 1934 a 1956. 4145701: óbitos de 1979 a 1996 (itens 6 e 7). 103444479: nascimentos de 1937 a 1939, com parte das imagens em cadeado |
+| Angelim | 4145557: óbitos, em livros de 1934 a 1940 |
+
+Óbito recente cita filhos e declarantes que podem estar vivos: esses dados não se guardam.
+
+**Igreja:** os filmes de [Bom Conselho](https://www.familysearch.org/pt/search/catalog/koha:988657) (1841 a 1953), [Correntes](https://www.familysearch.org/pt/search/catalog/koha:988656) (1882 a 1953), [São Bento do Una](https://www.familysearch.org/pt/search/catalog/koha:988658) e [Garanhuns](https://www.familysearch.org/pt/search/catalog/koha:988663) estão no catálogo. O de São Bento do Una, que testei, tem cadeado em casa, e os outros parecem iguais. O catálogo diz que se veem num [centro FamilySearch](https://www.familysearch.org/pt/centers/locator). Ligue antes, com o número do filme.
+
+**Exemplo inventado:** Rita Curió casou em Saloá em 1930. O lugar se chamava São Serafim e era de Bom Conselho: procure com os três nomes. Se ela casou na sede de Garanhuns em 1931, comece pelo índice datilografado, na letra do noivo.
+
+**Quando engana:** não achar na transcrição não descarta ninguém. Em nove livros de Bom Conselho e São João, ela perdeu de 6% a 27% dos nomes, conforme o livro. Os títulos do site erram os anos: abra a primeira e a última folha.
+
+## Agreste: donos de terra em 1920
+
+O [recenseamento de 1920, volume de Pernambuco](https://archive.org/details/recenseamento1920pe), no Internet Archive, dá o nome do dono e o do sítio, por município. Grátis, sem login. Li na imagem, em 26/12/2026: Águas Belas (págs. 8 a 12), Bom Conselho (50 a 57) e Correntes (149 a 163). Vizinhos de sítio com o mesmo sobrenome são boa pista de parentesco.
+
+*Engana* porque só traz quem era dono, sem idade nem parentes, e o texto automático erra muito nome. Leia a imagem do município inteiro.
 
 ## Cuidados daqui
 
@@ -63,8 +130,9 @@ No interior, surgiram depois Pesqueira (**1918**), Garanhuns (**1918**), Nazaré
 
 ## Falta escrever
 
-- Controle prático nas coleções pernambucanas do FamilySearch logado (IDs diretos e lista de municípios com restrição).
+- Controle prático nas coleções pernambucanas do FamilySearch logado, fora do Agreste (IDs diretos e lista de municípios com restrição).
 - Regras atuais de consulta e cópia digital no Arquivo da Arquidiocese de Olinda e Recife, no APEJE e no Memorial da Justiça do TJPE.
+- No Agreste: ler o miolo dos nascimentos de Águas Belas e dos livros de Correntes, Igapó, Saloá, Brejão, Jupi e Angelim.
 - Acervos regionais de Caruaru, Garanhuns, Goiana, Petrolina e Sertão do Pajeú.
 
 ---
