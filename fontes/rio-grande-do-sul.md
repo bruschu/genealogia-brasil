@@ -99,6 +99,21 @@ A Diocese de São Pedro do Rio Grande do Sul (Porto Alegre) foi criada em **1848
 
 Para famílias de origem **alemã e pomerana**, grande parte dos registros do século 19 e início do 20 está nas comunidades da **Igreja Evangélica de Confissão Luterana (IECLB)** ou da **Igreja Evangélica Luterana do Brasil (IELB)**, e não nos livros católicos. Muitos assentos antigos estão escritos em alemão (às vezes em caligrafia gótica *Kurrent*).
 
+### Evangélicos de São Leopoldo: livros já traduzidos
+Família alemã evangélica do Vale do Sinos não está nos livros católicos. Há livros que trazem os registros da comunidade já em português. O catálogo do FamilySearch mostra três:
+
+- *Livros de registro, comunidade evangélica de São Leopoldo: 1824-1905*, traduzidos e editados por Martin Norberto Dreher;
+- *Primeiras famílias evangélicas de Estância Velha*, de Suzana de Farias;
+- *Comunidade Evangélica de Conventos*, em Lajeado, tradução de Armindo L. Müller, com dados de imigrantes dos vales do Sinos, Caí, Taquari e Rio Pardo.
+
+1. Abra o [catálogo em São Leopoldo](https://www.familysearch.org/en/search/catalog/results?q.place=Brazil%2C%20Rio%20Grande%20do%20Sul%2C%20S%C3%A3o%20Leopoldo) e toque em "Church records". Deu erro? Recarregue a página.
+2. Toque no título e veja onde há exemplar.
+3. Não dá para ler ali? Procure o mesmo título em biblioteca de universidade ou de museu da região e peça a página do sobrenome.
+
+Exemplo inventado: Bento Jatobá, evangélico, nasceu em São Leopoldo em 1845 e não aparece nos batismos católicos. Peça a busca de "Jatobá" no livro de 1824 a 1905.
+
+*Engana:* é tradução, e não a imagem do livro. Visto em 28/12/2026: só os títulos no catálogo. Não abri os livros, e não sei quais picadas cada um cobre.
+
 ### Colônia alemã católica: o casamento pode dizer a aldeia
 O assento traz os pais dos noivos. Quando um deles nasceu na Europa, pode trazer também a aldeia e o bispado. Isso dá o que falta para procurar o batismo lá.
 
