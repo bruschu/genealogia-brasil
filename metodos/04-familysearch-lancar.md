@@ -57,7 +57,7 @@ Serve para não anexar em dobro e para achar os pais e avós citados no papel qu
 
 Exemplo inventado: o batismo de Rosa Jatobá, de 1883, está na ficha dela e na dos pais. Nas dos quatro avós, citados no mesmo termo, não está.
 
-Testado em 87 fichas, em 29/12/2026. **Quando engana:** no mesmo ano pode haver o registro de um irmão. O índice às vezes erra o dia. Fonte sem data pede abrir o registro para comparar.
+Testado em 87 fichas, em 29/12/2026. **Quando engana:** no mesmo ano pode haver o registro de um irmão. O índice às vezes erra o dia. Fonte sem data pede abrir o registro para comparar. Dica de [bruschu](https://github.com/bruschu), no [PR 233](https://github.com/jotage0410/genealogia-brasil/pull/233).
 
 ## Datas, nomes e lugares
 - Todo dado leva **motivo**: o que o papel mostra e o que é dedução.
