@@ -42,6 +42,20 @@ Exemplo inventado: a busca por `Jatobá` traz o testamento de Bento Jatobá, com
 
 *Engana* de quatro jeitos. A busca é por som e mistura sobrenomes parecidos. A comarca pode ser a da cidade vizinha: olhe também o município. Data `01/01` parece só preenchimento: conte com o ano. E o mesmo nome pode aparecer como morto e como inventariante, o que pode ser erro do índice. Testado em 28/12/2026.
 
+### APERS: ver se há habilitação de casamento da sua cidade
+Serve para saber em dois minutos se vale procurar ali o casamento da família. A [busca do APERS](https://buscadocumentos.apers.rs.gov.br/pesquisa-documentos), grátis e sem login, traz habilitações de casamento, mas só de alguns cartórios.
+
+1. Em **Busca por palavra**, escreva `habilitação` e um sobrenome comum na sua região, como Silva ou Müller. Preencha o ano inicial e o final com intervalo curto.
+2. Clique em **Pesquisar**. No teste, a tecla Enter não funcionou.
+3. No resultado, leia a lista **Classificação**, nos filtros: ela diz os cartórios que têm papel naquela busca.
+4. A sua cidade não apareceu? Repita com outro sobrenome e outros anos.
+
+Exemplo inventado: Bento Jatobá casou em Ijuí em 1945. `habilitação Silva`, em 1945, mostra Ijuí na lista. Então vale buscar `habilitação Jatobá`.
+
+Nos anos 1940, apareceram Antônio Prado, Caçapava do Sul, Cachoeira do Sul, Camaquã, Encantado, Flores da Cunha, Ijuí, Montenegro, Palmeira das Missões, Santa Maria, Santiago, Santo Ângelo, São Borja, São Vicente do Sul e Tapes. Novo Hamburgo e São Leopoldo não apareceram.
+
+*Engana* porque a lista só mostra os cartórios daquela busca, e não o acervo inteiro. Papel que não foi indexado pode existir: pergunte ao arquivo. Escrever o nome da cidade na busca não resolve, porque ela procura nome de gente: "São Leopoldo" trouxe um noivo chamado Leopoldo. Habilitação recente pode ser de gente viva: essa não se pesquisa. Testado em 29/12/2026 com Silva, Schmidt, Müller e Santos, entre 1940 e 1950. Dica de [bruschu](https://github.com/bruschu).
+
 ### Colonos chegados a Porto Alegre de 1857 a 1863
 O livro diz o dia da chegada e a colônia de destino. Tem um índice datilografado por sobrenome. A busca comum por nome pode não mostrar este livro, mas a busca por texto entra no filme: [comece por ela](#o-mesmo-filme-pela-busca-de-texto) e folheie se vier zero.
 
