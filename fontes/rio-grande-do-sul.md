@@ -260,6 +260,17 @@ Exemplo inventado: o verbete de Bento Jatobá, no primeiro volume, dá os pais d
 
 *Engana* porque a letra está fraca e a transcrição erra: um filho saiu com nomes diferentes nos dois verbetes. Testado em 29/12/2026: li na imagem o verbete de um marido e o da mulher, um em cada volume. As listas de filhos combinaram, e o óbito dele na igreja também, com um dia de diferença. Não folheei o volume inteiro. Dica de [bruschu](https://github.com/bruschu).
 
+**O índice de nomes.** Fica no [filme 004433860](https://www.familysearch.org/pt/search/film/004433860), com 194 imagens. Mostra em minutos se a pessoa tem verbete, sem depender da busca de texto, que falha. Serve também para achar a mulher pelo marido.
+
+1. Procure pelo primeiro nome, na grafia antiga: Ignacio, Izidoro, Ignez. Os Ignacios estão nas imagens 83 e 84. Os sobrenomes não seguem ordem: leia a lista inteira daquele nome.
+2. `c/c` quer dizer casado com. O número no fim é o do verbete.
+3. Do 1 ao 1020, pelo menos, o verbete está no filme 005893611. Do 1457 em diante, no 004433902. Entre um e outro, veja os dois.
+4. Dentro dos trechos que vi, os números seguem a ordem das imagens. Abra uma página, veja o número e vá para a frente ou para trás.
+
+Exemplo inventado: "Bento Jatobá c/c Maria Curió. 456" leva ao verbete 456, que pode ser o dela, com os filhos e os netos.
+
+*Engana* porque filho e neto citados dentro do verbete podem não estar no índice. Algumas páginas não têm transcrição, e a busca de texto não as acha. A primeira imagem tem cadeado. Testado em 29/12/2026: li as imagens 83 a 86, e o número de um casal levou ao verbete certo. Dica de [bruschu](https://github.com/bruschu).
+
 ### Novo Hamburgo: casamentos do cartório de 1942 a 1951, pela transcrição
 Serve para achar casamento que a busca por nome não mostra, e irmãos, pelos pais do noivo. O papel costuma trazer o nascimento dos noivos, os pais e onde eles moravam.
 
