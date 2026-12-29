@@ -303,6 +303,26 @@ Exemplo inventado: o texto diz "folha 30, 2 de maio de 1753, Rita, filha de Bent
 
 O livro de casamentos de 1748 a 1777 também tem a primeira imagem fechada e as outras que testamos abertas. No de óbitos que começa em 1748, abriram as duas páginas que procuramos. Um dos óbitos dizia de quem a pessoa era viúva.
 
+### Porto Alegre: qual livro de batismo abrir, 1844 a 1858
+Serve para não procurar a criança no livro errado, nem concluir que o livro não existe. A Matriz (Madre de Deus) e o Rosário tinham livros separados para crianças livres e para escravizadas, e o título no FamilySearch não avisa.
+
+| Igreja | Crianças | Anos | Filme | Transcrição |
+|---|---|---|---|---|
+| Matriz | livres | 1849 a 1858 | 004016117, item 3 | sim, em volume estragado |
+| Rosário | livres | 1844 a 1850 | 004016120, item 2 | não achei |
+| Rosário | livres | 1850 a 1856 | 004016120, item 3 | não achei |
+| Matriz | escravizadas | 1850 a 1864 | 004635551, item 2 | sim |
+| Rosário | escravizadas | 1844 a 1858 | 004016123, item 6 | sim |
+
+1. Comece pela igreja que a família usou em outro registro. Não achou? Veja a outra, e também Viamão.
+2. O livro de crianças livres da Matriz está guardado como "São Francisco dos Casais". Na minha busca de imagens por "Porto Alegre", ele não veio. Abra [esta busca](https://www.familysearch.org/pt/search/full-text/results?q.text=%2BJoaquina&q.groupName=004016117&count=100), com conta grátis, e toque em um resultado com "1849-1858" no título. Dentro do livro, o campo "Imagem" leva às outras páginas.
+3. Livro com transcrição: no mesmo endereço, troque `Joaquina` pelo nome que procura e `004016117` pelo filme da tabela. O `%2B` é o sinal de `+`, que obriga o nome a aparecer. O filme 004016117 traz também batismos de 1840 a 1849.
+4. Livro sem transcrição: folheie pela margem, onde está o nome da criança.
+
+Exemplo inventado: Bento Jatobá batizou um filho no Rosário em 1852. A irmã Rita não está lá. Antes de desistir, procure no livro da Matriz de 1849 a 1858.
+
+*Engana* porque a transcrição erra: zero na busca não prova ausência. "Faça sua busca novamente" é erro do site, não é zero. Testado em 29/12/2026: abri os cinco livros. No de 1850 a 1856 do Rosário, folheei quase todas as margens. No da Matriz, li cerca de 25 das 347 imagens. Nos de escravizados, só páginas de amostra. Dica de [bruschu](https://github.com/bruschu).
+
 ## Cuidados daqui
 
 - **Dois arquivos diferentes em Porto Alegre:** não confunda APERS (inventários, escrituras e cartórios) com AHRS (imigração, colônias e terras). Quase toda pesquisa no RS precisa dos dois.
