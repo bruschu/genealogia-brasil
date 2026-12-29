@@ -271,6 +271,24 @@ Exemplo inventado: `%2BCurió` no filme 005349009 traz só os casamentos em que 
 
 *Engana* porque é letra de mão, e a transcrição erra nomes: zero não prova ausência. "Faça sua busca novamente" é erro do site, não é zero. Não vi livro de casamento aberto depois de maio de 1951. Quem casou nesses anos pode estar vivo: use só para quem já morreu. Testado em 29/12/2026, com nomes comuns como controle: tentei nove filmes, os sete da tabela e mais dois, e voltou resultado em sete. Leia o zero com cuidado. Dica de [bruschu](https://github.com/bruschu), no [PR 252](https://github.com/jotage0410/genealogia-brasil/pull/252).
 
+### Novo Hamburgo: casamentos de Hamburgo Velho e de Lomba Grande, em livros à parte
+Serve para não dar por perdido um casamento que só foi procurado nos filmes da tabela de cima. A 2ª zona (Hamburgo Velho) e o distrito de Lomba Grande têm filmes próprios. O papel costuma trazer os pais dos noivos e onde eles moravam. Grátis, com conta do FamilySearch.
+
+| Cartório | Filme | Anos |
+|---|---|---|
+| Hamburgo Velho | 005350678 | outubro de 1944 a setembro de 1947 |
+| Hamburgo Velho | 005350679 | setembro de 1947 a novembro de 1949 |
+| Lomba Grande | 107303572 | fevereiro de 1938 a outubro de 1945 |
+| Lomba Grande | 107303573 | novembro de 1945 a janeiro de 1952 |
+
+1. Copie este endereço e troque o número do filme: `https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=005350678`.
+2. Abra o livro e o painel de transcrição, e passe página por página. O campo "Imagem" leva direto a um número.
+3. Achou um nome parecido? Leia a imagem.
+
+Exemplo inventado: o casamento de Bento Jatobá e Rita Curió, de 1946, não está nos filmes da 1ª zona. Procure no 005350678 e, se moravam na área rural, no 107303573.
+
+*Engana* porque é letra de mão, e a transcrição erra nomes: zero não prova ausência. No 107303573, as imagens de 172 em diante estão fechadas. O 107303574 (1952 a 1957) estava fechado em todas as páginas que tentei. Quem casou nesses anos pode estar vivo: use só para quem já morreu. Testado em 29/12/2026: li a transcrição dos quatro filmes da tabela, menos as páginas fechadas. Dica de [bruschu](https://github.com/bruschu).
+
 ## Presencial
 
 **Arquivo Público do Estado do Rio Grande do Sul (APERS)**, em Porto Alegre ([apers.rs.gov.br/pesquisa-no-acervo](https://www.apers.rs.gov.br/pesquisa-no-acervo)). Reúne livros originais de tabelionatos, inventários judiciais e grande acervo de registro civil antigo recolhido de cartórios do estado.
@@ -359,6 +377,17 @@ Exemplo inventado: o texto diz "folha 30, 2 de maio de 1753, Rita, filha de Bent
 *Engana* porque a transcrição pode deixar coisa de fora. Em um casamento, ela dizia que não havia avós, e a imagem trazia os dois avôs do noivo. Em outro caso, trocou a vila de origem do pai. Testado em 29/12/2026: seis batismos e dois casamentos achados pela folha. Cinco batismos e um casamento foram lidos na imagem, e os outros dois só na transcrição automática do site. Dica de [Anamolia](https://github.com/Anamolia), no [PR 248](https://github.com/jotage0410/genealogia-brasil/pull/248).
 
 O livro de casamentos de 1748 a 1777 também tem a primeira imagem fechada e as outras que testamos abertas. No de óbitos que começa em 1748, abriram as duas páginas que procuramos. Um dos óbitos dizia de quem a pessoa era viúva.
+
+### Gravataí: a continuação dos batismos, de 1805 a 1811
+Serve para não concluir que falta um batismo em Nossa Senhora dos Anjos, em Gravataí. No FamilySearch, o item 7 do filme 004637140 aparece como 1765 a 1816, mas acaba em 1805. A continuação está em outro filme: 004637141, item 1, de abril de 1805 a novembro de 1811. Grátis, com conta.
+
+1. Abra [este filme](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=004637141) e escolha o item 1. São 117 imagens.
+2. Passe página por página, com o painel de transcrição aberto. Muitos registros trazem os pais, a terra deles e os avós.
+3. Precisa de anos depois de 1811? A lista mostra os itens 2 a 4 indo até 1850. Esses eu não abri.
+
+Exemplo inventado: Rita Curió nasceu em Gravataí por volta de 1809. O título do primeiro filme sugere que ela estaria lá, mas o lugar certo é o item 1 do segundo.
+
+*Engana* porque há folhas manchadas no pé, onde o nome da criança some, e as imagens 47, 56 e 82 não têm transcrição. Às vezes o registro começa em uma folha e termina na outra. Testado em 29/12/2026: li pela transcrição as imagens 9 a 114, e uma delas na imagem. Dica de [bruschu](https://github.com/bruschu).
 
 ### Habilitação de casamento: os papéis dos noivos, por município
 O processo pode ter o que a certidão não conta, como o batismo do noivo estrangeiro. O Arquivo Público gaúcho guarda, e o FamilySearch fotografou por município. Vimos na lista: Camaquã, 1890 a 1948; Caçapava do Sul, 1892; Bagé, 8º distrito, 1916 a 1922; Rio Grande, 1905 a 1920; e uma ficha de "diverso municípios", 1896 a 1924.
