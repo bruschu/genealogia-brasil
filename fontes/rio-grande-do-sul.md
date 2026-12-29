@@ -11,6 +11,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Os passo a passo com d
 | [Acervo da DRT-RS na UFPel](https://wp.ufpel.edu.br/acervosdocumentaisndh/delegacia-regional-do-trabalho/) | Cerca de 630 mil fichas de pedido de carteira de trabalho no RS (1933 a 1968), com pais, data e lugar de nascimento, estado civil, filhos, profissão, firma e foto | Parte (1933 a 1944, cerca de 46 mil fichas) está em banco de dados no Núcleo de Documentação Histórica da UFPel (Pelotas). Confirme se há atendimento à distância na página de contato | endereço abriu em 27/12/2026; não testado com pedido |
 | FamilySearch, Igreja Católica (1738 a 1952), Registro Civil (1810 a 2022) e Registros Diversos do RS (1748 a 1998) | Batismos, casamentos e óbitos católicos, livros civis (incluindo cópias de cartórios no APERS), escrituras e registros de escravizados | Conta grátis no navegador ([Pesquisar no FamilySearch](https://www.familysearch.org/pt/search/)). O RS tem cobertura forte tanto no civil quanto no paroquial; para colônias alemãs, procure também livros de igrejas evangélicas/luteranas no Catálogo | exige login no navegador; não testado aqui |
 | [Relação de colonos chegados e destinos](https://www.familysearch.org/search/film/008162683?cat=1148359), códice C234 do AHRS, no FamilySearch | Colonos chegados a Porto Alegre de 1857 a 1863: navio, dia, chefe da família, nacionalidade, religião, profissão, número de pessoas por sexo e idade, destino e quem trouxe | Conta grátis. [Passo a passo, com o índice por sobrenome](#colonos-chegados-a-porto-alegre-de-1857-a-1863) | lido em 28/12/2026: parte do índice e quatro páginas do livro |
+| [Entrada de imigrantes em São Leopoldo](https://www.familysearch.org/search/film/008162683?cat=1148359), no mesmo filme | Quem chegou à colônia, família por família, com o dia. Vi folhas de 1825 a 1829 | Conta grátis. [Passo a passo](#chegada-a-são-leopoldo-quem-veio-no-mesmo-grupo) | lido em 28/12/2026: imagens 22 a 26, 34 a 50 e 61 |
 | [Lista de colonos de São Leopoldo, 1848](https://www.familysearch.org/search/film/008162683?cat=1148359), no mesmo filme | Cada casa, por picada e lote: nome, idade, profissão, religião e país de todas as pessoas | Conta grátis. [Passo a passo](#colonos-de-são-leopoldo-em-1848-casa-por-casa) | lido em 28/12/2026: cerca de 25 imagens |
 | Recenseamento de 1920, donos de terra do RS, na Biblioteca do IBGE: volumes [1](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v1.pdf) (Alfredo Chaves, Bento Gonçalves) e [2](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v2.pdf) (Garibaldi, Guaporé, Lagoa Vermelha) | Nome do dono e da localidade, por município | Grátis, sem login. PDF com texto: use Ctrl+F só com o sobrenome. O nome e a localidade podem sair separados no texto, então confira na página | testado em 28/12/2026: voltaram sobrenomes esperados em Guaporé, no volume 2. Os volumes 3 e 4 ninguém testou |
 | FamilySearch, livros das colônias italianas da Serra | Guaporé: "Registros de migração", 1886 a 1888, e "Registros de colonização", de 1891 em diante. Veranópolis: nascimentos de 1889 a 1895 | Conta grátis. [Passo a passo](#colônias-italianas-chegada-lote-e-os-quatro-avós) | testado em 28/12/2026: voltaram duas famílias inteiras já conhecidas |
@@ -41,6 +42,18 @@ O livro diz o dia da chegada e a colônia de destino. Tem um índice datilografa
 Exemplo inventado: o índice diz "Jatobá, Bento, 9". A página 9 está na imagem 348.
 
 *Engana* de dois jeitos. Nas páginas lidas de 1857, a família aparece só com o nome do chefe e o número de pessoas; nas de 1859, cada pessoa tem nome e idade. E os nomes estão aportuguesados: teste as variações.
+
+### Chegada a São Leopoldo: quem veio no mesmo grupo
+Dá o dia da chegada à colônia e quem veio junto, até cunhado e enteado com outro sobrenome.
+
+1. Abra o [filme 008162683](https://www.familysearch.org/search/film/008162683?cat=1148359) com a conta aberta e vá pelo número da imagem. O que já foi lido: 22 (folha da direita) a 26, chegada de 15 de janeiro de 1826; 34 a 50, folhas de 1827; 61, março de 1829.
+2. Ache a família. "M" é a mulher e "f" é filho ou filha. Às vezes há idade, ofício, religião, país e uma observação.
+3. Leia também as outras famílias do mesmo dia. O sobrenome do enteado pode estar em letra menor, ao lado do nome.
+4. Tem uma carta, uma lista de navio ou um estudo que cite passageiros? Compare. Vários nomes em comum indicam o mesmo navio.
+
+Exemplo inventado: Bento Jatobá, de 11 anos, não aparece como chefe de família. Está na casa de Gaspar Sabiá, com a palavra "enteado".
+
+*Engana:* muita folha está sem idade e sem país. Os nomes foram aportuguesados: Paul virou Paulo, e Georg, Jorge. O dia é o do registro na colônia, não o da saída da Europa. Não vi índice por nome, e as outras imagens não foram lidas. Testado em 28/12/2026: os nomes de uma carta de passageiros de janeiro de 1826 voltaram nas folhas do dia 15.
 
 ### Colonos de São Leopoldo em 1848, casa por casa
 Mostra a família inteira muito antes do registro civil, com quem veio da Europa e quem nasceu no Brasil.
