@@ -432,6 +432,18 @@ Em Canguçu, nos óbitos da sede (filme 004197444, itens 8 e 9, 1923 a 1932), o 
 
 *Testado* em 28/12/2026: a letra J dos itens 7 e 8 e dos dois livros de Canguçu, na imagem, e parte das transcrições. *Engana* porque não achei no site o livro de 07/11/1921 a maio de 1929: para esse intervalo, pergunte ao cartório. A busca por nome também mostra em 1922 ou 1925 óbitos que estão em livros de 1920 e de 1895: confira os anos no título do livro. Dica de [henriquedpl](https://github.com/henriquedpl).
 
+### Cartas de alforria de Porto Alegre, 1748 a 1888, pelo nome do senhor
+O livro *Que com seu trabalho nos sustenta: as cartas de alforria de Porto Alegre* resume as cartas de liberdade dos tabelionatos da cidade. Cada resumo traz a pessoa libertada, muitas vezes a mãe, a nação e a idade, o senhor, o motivo ou o preço, as datas, o livro e a folha. No FamilySearch, com conta grátis, ele está no filme **005345178** (403 imagens), com o título **Porto Alegre. Registros de escravidão 1748–1888**. Os livros originais estão em outros filmes, como o 005345943.
+
+1. No casamento ou no batismo, procure a frase "escrava que foi de" e anote o nome do senhor.
+2. Abra a [busca de texto do FamilySearch](https://www.familysearch.org/en/search/full-text/) e escreva o nome dele entre aspas, com o sinal de mais: `+"Bento Jatobá Velho"`. Não ponha a cidade: com ela, o resultado pode sumir.
+3. Abra os resultados com aquele título e leia todas as cartas do mesmo senhor. Mãe, irmãos e filhos podem estar em cartas separadas, às vezes de anos diferentes.
+4. Leia também o original, no filme do livro citado. A carta inteira pode dizer mais que o resumo.
+
+Exemplo inventado: o casamento de um filho, de 1825, diz que Rita "foi escrava de Bento Jatobá Velho". Uma carta de 1801 liberta Joana, de nação Angola, e os filhos dela, e um deles é Rita. Outra, de 1812, mostra que Rita ainda pagou pela liberdade.
+
+*Testado* em 29/12/2026: dois nomes de senhores levaram a nove cartas nos resumos, lidas na imagem ou na transcrição, e duas delas foram abertas também no livro original. *Engana* porque o resumo erra: numa carta, o ano do registro era outro no original. A mesma pessoa pode ter duas cartas, e duas pessoas da mesma casa podem ter o mesmo nome: compare a mãe e o senhor. O pai, só diga se a carta disser. Algumas imagens têm cadeado. Veja também [pesquisar pessoas escravizadas](../metodos/10-escravidao.md). Dica de [bruschu](https://github.com/bruschu).
+
 ## Não serviu
 
 - Ainda sem fontes registradas como fora do ar neste guia. Se algum catálogo ou formulário estadual deixar de abrir, anote aqui com a data.
