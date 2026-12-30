@@ -208,3 +208,17 @@ Exemplo inventado: Bento Jatobá morreu em 1931, mas o óbito só foi registrado
 *Engana* porque quem declarou décadas depois não viu o nascimento: a cidade pode ter saído de uma árvore da família. Vale como pista forte, não como prova de época. A falta de anotação nos dois livros também não diz que a pessoa estava viva.
 
 O que testamos, em 29/12/2026, no FamilySearch: um óbito registrado mais de 50 anos depois, lido na imagem, com a cidade de nascimento no exterior e correções do nome por ordem judicial; e um casamento achado em dois livros, em que só o original tinha as anotações. É um caso de cada. O pedido do processo ao fórum e a busca no lugar de origem **ainda não foram feitos**. Dica de [Avila237](https://github.com/Avila237).
+
+## O óbito não diz a família? Procure o mesmo número no livro
+No FamilySearch, o mesmo óbito pode estar em dois filmes. Um traz a certidão resumida, que às vezes cita só os pais. O outro é o livro do cartório, com o texto inteiro, que pode dizer o nome da mulher ou do marido, onde casaram e a lista dos filhos. Serve para saber de quem é um óbito de nome comum.
+
+1. Na certidão, anote o número do óbito, o livro, a folha e a data.
+2. Busque de novo no índice pelo **nome do pai e da mãe do morto**, sem o ano. O livro pode ter entrado com o nome torto e o ano errado.
+3. Confira na imagem se o número e a data são os mesmos. Leia até o fim, também na página seguinte: a lista dos filhos costuma vir depois da causa da morte.
+4. O livro não está no site, ou tem cadeado? Peça o [inteiro teor](#breve-relato-ou-inteiro-teor) com o número que você anotou.
+
+Exemplo inventado: a certidão de Bento Jatobá, óbito 120, diz só o nome dos pais. No livro, o óbito 120 diz "casado com Rita Curió" e dá sete filhos. Um deles é o seu avô.
+
+*Engana* porque quem declara pode errar a idade ou esquecer um filho: nome que falta na lista não prova que a pessoa não era filha. São dois papéis do mesmo registro, e contam como uma prova só. A lista pode citar gente viva: não publique.
+
+O que testamos, em 29/12/2026: um óbito de 1946 em São Leopoldo, no Rio Grande do Sul, lido na imagem nos dois filmes. O índice do livro dizia 1900. Foi um caso só. Dica de [bruschu](https://github.com/bruschu).
