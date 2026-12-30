@@ -268,6 +268,15 @@ Três cuidados:
 
 Testado em 27/12/2026. No mesmo dia o site do governo dos Açores, onde ficam as fotos, barrou a nossa conexão, e os filmes de lá que tentamos no FamilySearch só abrem em centro parceiro. Se acontecer com você, não tente contornar: anote o livro e peça ao arquivo.
 
+**Deu zero numa freguesia? Veja quanto dela já foi trabalhado.** O mapa da página inicial do [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/) mostra o número de registros de cada freguesia. Serve para separar "não está aqui" de "esta freguesia quase não foi feita".
+
+1. No mapa, aproxime até a freguesia e leia o número.
+2. Número alto? O zero vale um pouco mais. Busque de novo pelo casal: `Bento%Jatobá%` em **Nome** e `Rita%` no cônjuge.
+3. Número baixo? O zero não diz nada. Volte ao livro de igreja.
+4. Procure na ilha e também no Brasil. A mesma pessoa pode ter duas fichas, cada uma com filhos diferentes.
+
+*Engana* porque uma ficha pode juntar dois homens de mesmo nome ou trazer data impossível. Compare com o papel do Brasil. Testado em 29/12/2026: Cedros, no Faial, tinha mais de 29 mil registros, e Santa Bárbara, na Terceira, 90. Mesmo assim, havia famílias de Santa Bárbara, por causa dos filhos batizados em Rio Grande. Dica de [bruschu](https://github.com/bruschu).
+
 ### Madeira: o livro de igreja com foto
 Serve quando você sabe a **freguesia** da Madeira e quer ver o livro.
 
